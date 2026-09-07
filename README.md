@@ -1,5 +1,8 @@
 # Torque
 
+> **Archived:** Meridian now owns this workflow. Keep this repository for history only.
+> Use `~/dev/meridian` for active GSD, BMAD, and Superpowers integration.
+
 > **v0.3.0** — A [Claude Code](https://docs.anthropic.com/en/docs/claude-code) skill that converts [GSD](https://github.com/cline/gsd) + [Superpowers](https://github.com/obra/superpowers) into one coherent workflow
 
 One skill that makes two powerful systems work as one. No database, no config, no overhead — just intelligent routing.
