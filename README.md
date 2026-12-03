@@ -149,3 +149,7 @@ torque/
 ## License
 
 MIT
+
+## Commit hooks
+
+Run once per clone: `git config core.hooksPath scripts/hooks` (blocks bad commit subjects; tests: `python3 scripts/test_commit_subject_check.py`).
